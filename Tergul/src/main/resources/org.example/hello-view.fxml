@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.HelloController"
+      alignment="CENTER" spacing="12"
+      prefWidth="320" prefHeight="240"
+      stylesheets="@styles.css">
+    <children>
+        <Label fx:id="welcomeText" text="Hello JavaFX!"/>
+        <Button text="Click me" />
+    </children>
+</VBox>
